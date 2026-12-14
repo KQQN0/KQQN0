@@ -118,4 +118,3 @@ A custom NOC (Network Operations Center) providing real-time telemetry, process 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=00F0FF&height=100&section=footer&text=Keep%20Coding,%20Keep%20Debugging&fontSize=20&fontColor=0a0a0a" alt="Wave Footer" />
-```
